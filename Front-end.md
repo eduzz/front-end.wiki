@@ -1,0 +1,1 @@
+Esta Wiki tem como objetivo reunir uma coleção abrangente de padrões de front-end e documentações para auxiliar no desenvolvimento de projetos web/mobile.

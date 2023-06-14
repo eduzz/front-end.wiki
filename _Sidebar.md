@@ -1,6 +1,7 @@
   * [Home](./Home)
   * [Boas práticas](./Boas-práticas)
   * [Processo de inclusão de biblioteca](./Processo-de-inclusão-de-biblioteca)
+  * [Requisitos de entrega](./Requisitos-de-entrega)
   * Teste
     * [teste de pasta](./Teste%3A-teste-de-pasta)
 

@@ -1,4 +1,5 @@
   * [Home](./Home)
+  * [Arquiteturas padrões:React](./Arquiteturas-padrões:React)
   * [Bibliotecas padrões](./Bibliotecas-padrões)
     * [Processo de inclusão de biblioteca](./Bibliotecas-padrões%3A-Processo-de-inclusão-de-biblioteca)
     * [Vite](./Bibliotecas-padrões%3A-Vite)

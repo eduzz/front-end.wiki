@@ -5,7 +5,7 @@
     * [Processo de inclusão de biblioteca](./Bibliotecas-padrões%3A-Processo-de-inclusão-de-biblioteca)
     * [Vite](./Bibliotecas-padrões%3A-Vite)
     * [Zustand](./Bibliotecas-padrões%3A-Zustand)
-  * [Boas práticas](./Boas-práticas)
+  * [Boas práticas no desenvolvimento](./Boas-práticas-no-desenvolvimento)
   * [Requisitos de entrega](./Requisitos-de-entrega)
 
 

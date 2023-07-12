@@ -1,7 +1,7 @@
   * [Home](./Home)
   * Arquiteturas padrões
     * [Micro frontend](./Arquiteturas-padrões%3A-Micro-frontend)
-    * [React](./Arquiteturas-padrões%3A-React)
+    * [Pastas](./Arquiteturas-padrões%3A-Pastas)
   * [Bibliotecas padrões](./Bibliotecas-padrões)
     * [Processo de inclusão de biblioteca](./Bibliotecas-padrões%3A-Processo-de-inclusão-de-biblioteca)
   * [Boas práticas no desenvolvimento](./Boas-práticas-no-desenvolvimento)
